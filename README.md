@@ -1,6 +1,6 @@
 # Public Content
 
-Public talks and blog posts by [Kirk Baird](https://x.com/kirkthebaird).
+Public talks, podcasts and blog posts by [Kirk Baird](https://x.com/kirkthebaird).
 
 ## Talks
 
@@ -17,6 +17,12 @@ Public talks and blog posts by [Kirk Baird](https://x.com/kirkthebaird).
 | 2024 | Common Vulnerabilities in Bridges | DeFi Security Summit | [YouTube](https://youtu.be/eUbqrSpu3ps) | [Google Slides](https://docs.google.com/presentation/d/1TKg-G23T2c1n4PBWYP_bkYkC-KYgOZON_qsISj1UHSw/edit?usp=sharing) |
 | 2024 | Security Advancements in Digital Assets (Digital Assets Breakfast) | Blockchain Week Australia (Sydney) | | |
 | 2023 | Security & Common Pitfalls of Merkle Trees | Secureum | [YouTube](https://youtu.be/OLdmqfsmOPY) | [PDF](slides/2023-secureum-merkle-trees.pdf) |
+
+## Podcasts
+
+| Date | Episode | Show | Listen |
+| ---- | ------- | ---- | ------ |
+| 2026-08 | Cybersecurity, Quantum Risk and Protecting the Digital Economy | The House is Digital (Digital Economy Council of Australia) | [Spotify](https://open.spotify.com/episode/50wJKXjbWVTKPOj1AVCdcL) |
 
 ## Blog Posts
 
