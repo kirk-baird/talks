@@ -6,6 +6,7 @@ Public talks, podcasts and blog posts by [Kirk Baird](https://x.com/kirkthebaird
 
 | Year | Talk | Event | Watch | Slides |
 | ---- | ---- | ----- | ----- | ------ |
+| 2026 | The Attack Surface Moved: AI, Infrastructure and the New Web3 Threat Model | Synopsis Edition 7 (online) | [YouTube](https://youtu.be/usCSW4kCCvw) | [PDF](slides/2026-synopsis-attack-surface-moved.pdf) |
 | 2026 | Freeze Commit Security Reviews Can't Keep Up with Modern Development | Devcon 8 (Mumbai) | [YouTube](https://youtu.be/juVYx6E-tb0) | [Google Slides](https://docs.google.com/presentation/d/1UT7P-jjYUK4Ohf32wHG613Ne3c63Hxh1HtSNxN2ypuA/edit?usp=sharing) |
 | 2026 | State of Web3 Security: Is the Worst Behind us or Ahead? (panel) | Devcon 8 (Mumbai) | [YouTube](https://youtu.be/A2ZsTbbI_qU) | |
 | 2026 | Why Blockchain Security Has Failed: Single Points of Failure | DeFi Security Summit (Mumbai) | [YouTube](https://youtu.be/J9q6FMKIQrw) | [Google Slides](https://docs.google.com/presentation/d/1MODVCGqEf-n4OJYZkF_Zs5ONlcycJOqg-wKCMVllE0w/edit?usp=sharing) |
